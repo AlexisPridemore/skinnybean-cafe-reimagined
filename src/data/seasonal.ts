@@ -1,7 +1,7 @@
 import type { MenuGroup } from "./menu";
 
 // Seasonal chalkboard menu — swap this block out each season.
-// Prices and copy come from the café's handwritten fall board.
+// Prices and copy come from the café's winter seasonal specials menu.
 export type SeasonalMenu = {
   season: string;
   headline: string;
@@ -10,18 +10,18 @@ export type SeasonalMenu = {
 };
 
 export const seasonalMenu: SeasonalMenu = {
-  season: "Fall",
-  headline: "Hello Fall",
+  season: "Winter",
+  headline: "Happy Holidays!",
   blurb:
     "Straight off our chalkboard — limited-time favorites that rotate with the seasons.",
   groups: [
     {
-      name: "Fall Plates",
+      name: "Holiday Plates",
       items: [
         {
           name: "Sarah's Keto",
           price: "$10.00",
-          description: "Eggs, bacon, spinach, mozz, cheddar, and Signature sauce, pressed.",
+          description: "Eggs, bacon, spinach, tomatoes, mozz, cheddar, and Signature sauce, pressed.",
         },
         {
           name: "Supreme Sunrise Nachos",
@@ -33,35 +33,37 @@ export const seasonalMenu: SeasonalMenu = {
           name: "Asiago Ave",
           price: "$9.00",
           description:
-            "Bacon, egg, and cheese on an asiago bagel with jalapeño cream cheese and a drizzle.",
+            "Bacon, egg, and cheese on an asiago bagel with jalapeño cream cheese and honey drizzle.",
         },
       ],
     },
     {
-      name: "Fall Sips",
+      name: "Holiday Sips",
       items: [
         {
-          name: "Witch's Fuel",
+          name: "Peppermint White Mocha Matcha",
+          price: "$6.75",
+          description: "Peppermint and white chocolate matcha with raspberry cold foam.",
+        },
+        {
+          name: "Peanut Butter Cup Latte",
+          price: "$7.50",
+          description: "Peanut butter and chocolate latte.",
+        },
+        {
+          name: "Peppermint Mocha Latte",
           price: "$7.00",
-          description: "Caramel apple energy lemonade with caramel cold foam.",
+          description: "Peppermint and chocolate latte.",
         },
         {
-          name: "Oatmeal Pie Latte",
-          price: "$7.25",
-          description:
-            "Oatmeal, caramel, and cinnamon with white chocolate drizzle and cinnamon cold foam.",
+          name: "Mocha Crush",
+          price: "$7.00",
+          description: "Chocolate-covered orange latte.",
         },
-        { name: "Apple Cider Chai", price: "$6.50" },
-        { name: "Pumpkin Latte", price: "$6.50" },
         {
-          name: "SF Caramel Pumpkin Latte",
+          name: "Gingerbread Cookie Latte",
           price: "$6.50",
-          description: "Sugar-free caramel and pumpkin latte.",
-        },
-        {
-          name: "Asia's Apple Pie",
-          price: "$7.00",
-          description: "Caramel apple vanilla latte with cold foam.",
+          description: "Gingerbread cookie latte. Also available as matcha.",
         },
         {
           name: "The Ari",
@@ -75,6 +77,14 @@ export const seasonalMenu: SeasonalMenu = {
           description:
             "Honey, cinnamon, sea salt, and vanilla in oat milk with cinnamon cold foam.",
         },
+        {
+          name: "The Sean",
+          price: "$6.50",
+          description:
+            "Vanilla, coconut, hazelnut, and sea salt espresso with caramel and white chocolate drizzle, topped with coconut and hazelnut cold foam.",
+        },
+        { name: "Hot Cocoa", price: "$5.25" },
+        { name: "Biscoff Latte", price: "$7.50" },
       ],
     },
   ],
